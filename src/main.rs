@@ -1,28 +1,23 @@
-#[derive(Debug)]
-struct Task {
-    title: String,
-    completed: bool,
-}
-
-fn print_tasks(tasks: &Vec<Task>) {
-    for task in tasks {
-        let status = if task.completed { "✅" } else { "❌" };
-        println!("{} {}", status, task.title);
-    }
+﻿#[derive(Debug)]
+struct Event {
+    year: u32,
+    description: String,
 }
 
 fn main() {
-    let tasks = vec![
-        Task {
-            title: "Выучить Rust".to_string(),
-            completed: false,
+    let events = vec![
+        Event {
+            year: 2015,
+            description: "Вышла стабильная версия Rust 1.0 🦀".to_string(),
         },
-        Task {
-            title: "Написать To-Do List".to_string(),
-            completed: true,
+        Event {
+            year: 2024,
+            description: "Я стал разработчиком на Rust! 💪".to_string(),
         },
     ];
 
-    println!("Мои задачи:");
-    print_tasks(&tasks);
+    for event in &events {
+        println!("{}: {}", event.year, event.description);
+    }
+    println!("Всего событий: {}", events.len());
 }
