@@ -11,7 +11,7 @@ fn print_tasks(tasks: &Vec<Task>) {
     }
 }
 
-fn main() {
+fn main_01() {
     let tasks = vec![
         Task {
             title: "Выучить Rust".to_string(),
